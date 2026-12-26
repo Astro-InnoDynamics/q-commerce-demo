@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore a sample catalog from the Q Commerce quantum marketplace.">
+  <title>Q Commerce — Quantum Marketplace Demo</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to Content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="Q Commerce home"><span class="brand-mark" aria-hidden="true">Q</span><span>Q Commerce<small>Quantum Marketplace</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#catalog" data-category="Hardware">Hardware</a>
+        <a href="#catalog" data-category="Software">Software</a>
+        <a href="#catalog" data-category="Learning">Learning</a>
+        <a href="#catalog" data-category="Talent">Talent</a>
+      </nav>
+      <button class="theme-control" type="button" hidden aria-label="Switch to dark theme"><span aria-hidden="true">☾</span></button>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <p class="notice"><strong>Public Demo</strong> Sample listings for exploring the marketplace.</p>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Build What’s Next in <em>Quantum.</em></h1>
+        <p>Explore the equipment, tools, learning resources, and specialists that take a quantum project from first circuit to working lab.</p>
+        <a class="primary" href="#catalog" data-category="All">Explore the Catalog</a>
+      </div>
+      <img src="./assets/hero-quantum-lab.webp" width="960" height="600" alt="Quantum research equipment illuminated in a laboratory" fetchpriority="high">
+    </section>
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <div><h2 id="catalog-title">Sample Catalog</h2><p>Browse examples across the quantum marketplace.</p></div>
+        <label class="search" hidden>Search sample products<input type="search" placeholder="Try photonic or simulator" maxlength="100"></label>
+      </div>
+      <div class="filters" role="group" aria-label="Filter catalog by category" hidden>
+        <button type="button" aria-pressed="true" data-category="All">All Listings</button>
+        <button type="button" aria-pressed="false" data-category="Hardware">Hardware</button>
+        <button type="button" aria-pressed="false" data-category="Software">Software</button>
+        <button type="button" aria-pressed="false" data-category="Learning">Learning</button>
+        <button type="button" aria-pressed="false" data-category="Talent">Talent</button>
+      </div>
+      <p class="count" role="status" hidden></p>
+      <div class="product-grid">
+        <article data-product="Hardware">
+          <img src="./assets/hardware-optics.webp" width="640" height="400" loading="lazy" alt="Optical components on a photonics bench">
+          <div class="product-copy"><p class="category">Hardware</p><h3>Photonic Circuit Workbench</h3><p>Explore a lab setup for optical alignment, circuit experiments, and photon detection.</p><details><summary>View Sample Details</summary><p>Example setup includes a breadboard, fiber connections, and adjustable optics mounts. An application engineer would help configure the bench.</p></details></div>
+        </article>
+        <article data-product="Hardware">
+          <img src="./assets/hardware-teaching.webp" width="640" height="400" loading="lazy" alt="Hands-on electronics and optics teaching equipment">
+          <div class="product-copy"><p class="category">Hardware</p><h3>Quantum Optics Teaching Kit</h3><p>Introduce students to polarization, interference, and measurement through bench experiments.</p><details><summary>View Sample Details</summary><p>Example kit includes optical mounts, polarizers, experiment guides, and instructor materials.</p></details></div>
+        </article>
+        <article data-product="Software">
+          <img src="./assets/software-compute.webp" width="640" height="400" loading="lazy" alt="Quantum computing software displayed on a workstation">
+          <div class="product-copy"><p class="category">Software</p><h3>Quantum Circuit Simulator</h3><p>Build circuits, try noise models, and compare measurement results on classical hardware.</p><details><summary>View Sample Details</summary><p>Sample capabilities include circuit visualization, parameter sweeps, and ideal and noisy simulations.</p></details></div>
+        </article>
+        <article data-product="Software">
+          <img src="./assets/software-ai.webp" width="640" height="400" loading="lazy" alt="Research workspace for quantum machine learning">
+          <div class="product-copy"><p class="category">Software</p><h3>Quantum Machine Learning Toolkit</h3><p>Experiment with quantum kernels and hybrid classical-quantum models.</p><details><summary>View Sample Details</summary><p>Illustrative toolkit includes variational classifiers, notebook examples, and comparison tools for classical baselines.</p></details></div>
+        </article>
+        <article data-product="Learning">
+          <img src="./assets/quantum-book-foundations.webp" width="640" height="400" loading="lazy" alt="Quantum computing foundations learning materials">
+          <div class="product-copy"><p class="category">Learning</p><h3>Quantum Computing Foundations</h3><p>Start with qubits, gates, and measurements before building your first circuit.</p><details><summary>View Sample Details</summary><p>Example learning path combines introductory reading, circuit exercises, and a measurement lab.</p></details></div>
+        </article>
+        <article data-product="Talent">
+          <img src="./assets/talent.webp" width="640" height="400" loading="lazy" alt="Quantum engineering specialists working in a lab">
+          <div class="product-copy"><p class="category">Talent</p><h3>Quantum Lab Consultant</h3><p>Explore how a specialist can help scope a lab setup, research project, or training plan.</p><details><summary>View Sample Details</summary><p>Example engagement includes requirements discovery, an equipment shortlist, and a written implementation plan.</p></details></div>
+        </article>
+      </div>
+      <p class="empty" hidden>No sample listings match. Try a different search or clear the filters.</p>
+    </section>
+  </main>
+  <footer><div class="shell"><strong>Q Commerce</strong><p>Quantum marketplace demonstration. Purchases and account registration are unavailable in this demo.</p></div></footer>
+</body>
+</html>
