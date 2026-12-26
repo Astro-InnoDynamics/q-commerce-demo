@@ -1,79 +1,40 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore a sample catalog from the Q Commerce quantum marketplace.">
-  <title>Q Commerce — Quantum Marketplace Demo</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./demo.js" defer></script>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to Content</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="./" aria-label="Q Commerce home"><span class="brand-mark" aria-hidden="true">Q</span><span>Q Commerce<small>Quantum Marketplace</small></span></a>
-      <nav aria-label="Main navigation">
-        <a href="#catalog" data-category="Hardware">Hardware</a>
-        <a href="#catalog" data-category="Software">Software</a>
-        <a href="#catalog" data-category="Learning">Learning</a>
-        <a href="#catalog" data-category="Talent">Talent</a>
-      </nav>
-      <button class="theme-control" type="button" hidden aria-label="Switch to dark theme"><span aria-hidden="true">☾</span></button>
-    </div>
-  </header>
-  <main id="main" class="shell">
-    <p class="notice"><strong>Public Demo</strong> Sample listings for exploring the marketplace.</p>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title">Build What’s Next in <em>Quantum.</em></h1>
-        <p>Explore the equipment, tools, learning resources, and specialists that take a quantum project from first circuit to working lab.</p>
-        <a class="primary" href="#catalog" data-category="All">Explore the Catalog</a>
-      </div>
-      <img src="./assets/hero-quantum-lab.webp" width="960" height="600" alt="Quantum research equipment illuminated in a laboratory" fetchpriority="high">
-    </section>
-    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
-      <div class="catalog-head">
-        <div><h2 id="catalog-title">Sample Catalog</h2><p>Browse examples across the quantum marketplace.</p></div>
-        <label class="search" hidden>Search sample products<input type="search" placeholder="Try photonic or simulator" maxlength="100"></label>
-      </div>
-      <div class="filters" role="group" aria-label="Filter catalog by category" hidden>
-        <button type="button" aria-pressed="true" data-category="All">All Listings</button>
-        <button type="button" aria-pressed="false" data-category="Hardware">Hardware</button>
-        <button type="button" aria-pressed="false" data-category="Software">Software</button>
-        <button type="button" aria-pressed="false" data-category="Learning">Learning</button>
-        <button type="button" aria-pressed="false" data-category="Talent">Talent</button>
-      </div>
-      <p class="count" role="status" hidden></p>
-      <div class="product-grid">
-        <article data-product="Hardware">
-          <img src="./assets/hardware-optics.webp" width="640" height="400" loading="lazy" alt="Optical components on a photonics bench">
-          <div class="product-copy"><p class="category">Hardware</p><h3>Photonic Circuit Workbench</h3><p>Explore a lab setup for optical alignment, circuit experiments, and photon detection.</p><details><summary>View Sample Details</summary><p>Example setup includes a breadboard, fiber connections, and adjustable optics mounts. An application engineer would help configure the bench.</p></details></div>
-        </article>
-        <article data-product="Hardware">
-          <img src="./assets/hardware-teaching.webp" width="640" height="400" loading="lazy" alt="Hands-on electronics and optics teaching equipment">
-          <div class="product-copy"><p class="category">Hardware</p><h3>Quantum Optics Teaching Kit</h3><p>Introduce students to polarization, interference, and measurement through bench experiments.</p><details><summary>View Sample Details</summary><p>Example kit includes optical mounts, polarizers, experiment guides, and instructor materials.</p></details></div>
-        </article>
-        <article data-product="Software">
-          <img src="./assets/software-compute.webp" width="640" height="400" loading="lazy" alt="Quantum computing software displayed on a workstation">
-          <div class="product-copy"><p class="category">Software</p><h3>Quantum Circuit Simulator</h3><p>Build circuits, try noise models, and compare measurement results on classical hardware.</p><details><summary>View Sample Details</summary><p>Sample capabilities include circuit visualization, parameter sweeps, and ideal and noisy simulations.</p></details></div>
-        </article>
-        <article data-product="Software">
-          <img src="./assets/software-ai.webp" width="640" height="400" loading="lazy" alt="Research workspace for quantum machine learning">
-          <div class="product-copy"><p class="category">Software</p><h3>Quantum Machine Learning Toolkit</h3><p>Experiment with quantum kernels and hybrid classical-quantum models.</p><details><summary>View Sample Details</summary><p>Illustrative toolkit includes variational classifiers, notebook examples, and comparison tools for classical baselines.</p></details></div>
-        </article>
-        <article data-product="Learning">
-          <img src="./assets/quantum-book-foundations.webp" width="640" height="400" loading="lazy" alt="Quantum computing foundations learning materials">
-          <div class="product-copy"><p class="category">Learning</p><h3>Quantum Computing Foundations</h3><p>Start with qubits, gates, and measurements before building your first circuit.</p><details><summary>View Sample Details</summary><p>Example learning path combines introductory reading, circuit exercises, and a measurement lab.</p></details></div>
-        </article>
-        <article data-product="Talent">
-          <img src="./assets/talent.webp" width="640" height="400" loading="lazy" alt="Quantum engineering specialists working in a lab">
-          <div class="product-copy"><p class="category">Talent</p><h3>Quantum Lab Consultant</h3><p>Explore how a specialist can help scope a lab setup, research project, or training plan.</p><details><summary>View Sample Details</summary><p>Example engagement includes requirements discovery, an equipment shortlist, and a written implementation plan.</p></details></div>
-        </article>
-      </div>
-      <p class="empty" hidden>No sample listings match. Try a different search or clear the filters.</p>
-    </section>
-  </main>
-  <footer><div class="shell"><strong>Q Commerce</strong><p>Quantum marketplace demonstration. Purchases and account registration are unavailable in this demo.</p></div></footer>
-</body>
-</html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore sample quantum marketplace listings in the Q Commerce project demo.">
+<title>Quantum Marketplace — Q Commerce Demo</title>
+<script src="./demo.js" defer></script><link rel="stylesheet" href="./styles.css">
+</head><body>
+<a class="skip" href="#main">Skip to Content</a>
+<header class="site-header">
+<div class="shell head-row">
+<a class="brand" href="./" aria-label="Q Commerce home"><span class="mark" aria-hidden="true">Q</span><span>Q Commerce<small>Quantum Store</small></span></a>
+<form action="./catalog/" method="get" role="search" aria-label="Catalog search"><label class="sr-only" for="site-search">Search Sample Catalog</label><input id="site-search" type="search" name="q" maxlength="100" placeholder="Search the sample catalog" required><button type="submit" aria-label="Search Catalog"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" /></svg></button></form>
+<div class="head-actions"><span>Public Demo</span><button type="button" class="theme" aria-label="Switch to dark theme" hidden><span data-icon="moon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg></span><span data-icon="sun" hidden><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"/></svg></span></button></div>
+</div>
+<nav class="site-nav" aria-label="Marketplace departments"><div class="shell"><a href="./" aria-current="page"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9v11h14V9M10 20v-6h4v6" /></svg><span>Home</span></a><a href="./hardware/"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" /><rect x="9" y="9" width="6" height="6" rx="1" /><path d="M9 3v3m6-3v3m-6 12v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3" /></svg><span>Hardware</span></a><a href="./software/"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18" /></svg><span>Software</span></a><a href="./tutorials/"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6m4-2v7" /></svg><span>Tutorials</span></a><a href="./talent/"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5" /><path d="M2 21v-2a7 7 0 0 1 14 0v2m6 0v-2a7 7 0 0 0-5-6.7m.5-7.8a3.5 3.5 0 0 1 0 7" /></svg><span>Talent</span></a><a href="./catalog/"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18M9 9v12m4-8h4m-4 4h4" /></svg><span>Catalog</span></a></div></nav>
+</header>
+<main id="main" tabindex="-1" class="shell"><p class="demo-notice"><strong>Demo</strong> Browse sample products and resources across the marketplace.</p>
+<section class="hero" aria-label="Featured marketplace slides">
+<div class="slide" data-slide="0">
+<div class="slide-copy"><p class="eyebrow">Q Commerce / Marketplace</p><h1>Build What’s Next<br><em>in Quantum.</em></h1><p>Find the hardware, software, tutorials, and specialists to take your quantum project from first circuit to working lab.</p>
+<div class="hero-actions"><a class="primary" href="#departments">Explore the Marketplace</a><a class="secondary" href="./tutorials/">Start Learning</a></div></div>
+<img src="./assets/quantum-lab.webp" width="960" height="600" alt="" fetchpriority='high'></div><div class="slide" data-slide="1" hidden>
+<div class="slide-copy"><p class="eyebrow">Q Commerce / Hardware</p><h1>Equip Your<br><em>Quantum Lab.</em></h1><p>Browse quantum processors, control electronics, and development kits for your next lab or research project.</p>
+<div class="hero-actions"><a class="primary" href="./hardware/">Explore Hardware</a></div></div>
+<img src="./assets/hero-quantum-lab.webp" width="960" height="600" alt="" ></div><div class="slide" data-slide="2" hidden>
+<div class="slide-copy"><p class="eyebrow">Q Commerce / Software</p><h1>Build Better<br><em>Quantum Tools.</em></h1><p>Explore simulators, SDKs, and quantum software organized by domain.</p>
+<div class="hero-actions"><a class="primary" href="./software/">Browse Software</a></div></div>
+<img src="./assets/hero-quantum-tools.webp" width="960" height="600" alt="" ></div><div class="slide" data-slide="3" hidden>
+<div class="slide-copy"><p class="eyebrow">Q Commerce / Tutorials</p><h1>Run Your First<br><em>Quantum Circuit.</em></h1><p>Start with qubits and gates, then explore measurements in a guided lesson.</p>
+<div class="hero-actions"><a class="primary" href="./tutorials/">Start Learning</a></div></div>
+<img src="./assets/hero-quantum-circuit.webp" width="960" height="600" alt="" ></div>
+<div class="slide-controls" role="group" aria-label="Featured slide controls" hidden>
+<button type="button" data-step="-1" aria-label="Previous slide">‹</button><button type="button" class="dot" data-index="0" aria-label="Show Marketplace slide" aria-pressed="true"></button><button type="button" class="dot" data-index="1" aria-label="Show Hardware slide" aria-pressed="false"></button><button type="button" class="dot" data-index="2" aria-label="Show Software slide" aria-pressed="false"></button><button type="button" class="dot" data-index="3" aria-label="Show Tutorials slide" aria-pressed="false"></button><button type="button" data-step="1" aria-label="Next slide">›</button></div>
+</section>
+<section class="panel" id="departments"><h2>Explore the Marketplace</h2><div class="tile-grid"><a class="tile dept" href="./hardware/"><img src="./assets/hardware.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Quantum Hardware</h3><p>Processors, control electronics and development kits.</p><span class="tile-action">Explore Hardware</span></div></a><a class="tile dept" href="./software/"><img src="./assets/software.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Quantum Software</h3><p>SDKs, simulators, algorithms and cloud tools.</p><span class="tile-action">Browse Software</span></div></a><a class="tile dept" href="./tutorials/"><img src="./assets/tutorials.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Quantum Tutorials</h3><p>Learn the fundamentals and build your first circuit.</p><span class="tile-action">Start Learning</span></div></a><a class="tile dept" href="./talent/"><img src="./assets/talent.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Quantum Talent</h3><p>Find expertise for research, integration and training.</p><span class="tile-action">Explore Expertise</span></div></a></div></section><section class="panel" id="join"><h2>Join the Marketplace</h2><div class="tile-grid three"><article class="tile"><img src="./assets/join-seller.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Join as a Seller</h3><p>See how quantum hardware, software, and lab equipment fit into the marketplace.</p></div></article><article class="tile"><img src="./assets/join-talent.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Join as Quantum Talent</h3><p>Explore example roles in research, engineering, and training.</p></div></article><article class="tile"><img src="./assets/join-membership.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Join as a Premium Member</h3><p>A sample membership concept for teams working across the quantum ecosystem.</p></div></article></div></section><section class="panel" id="offers"><h2>Offers and Free Resources</h2><div class="tile-grid "><article class="tile"><img src="./assets/offers-categories.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Category-Wise Offers</h3><p>An example of how the marketplace groups offers by department.</p></div></article><article class="tile"><img src="./assets/offers-companies.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Company-Wise Offers</h3><p>An example of a company-specific promotion.</p></div></article><article class="tile"><img src="./assets/offers-special.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Special Offers</h3><p>A preview of the marketplace’s featured offers section.</p></div></article><article class="tile"><img src="./assets/offers-free.webp" width="760" height="400" alt="" loading="lazy"><div class="card-copy"><h3>Free Resources</h3><p>Explore sample lessons and reading paths in Tutorials.</p></div></article></div></section></main>
+<footer><div class="shell footer-grid"><nav aria-label="Footer marketplace"><h2>Marketplace</h2><ul><li><a href="./hardware/">Hardware</a></li><li><a href="./software/">Software</a></li><li><a href="./tutorials/">Tutorials</a></li><li><a href="./talent/">Talent</a></li><li><a href="./catalog/">Sample Catalog</a></li></ul></nav>
+<div><h2>QPlugins Technologies</h2><p>Quantum hardware, software, education, and talent.</p><p><a href="https://qplugins.com/">QPlugins.com</a></p></div>
+<div><h2>About This Demo</h2><p>Illustrative listings for the Q Commerce project. Purchasing, account registration, and bookings are unavailable.</p></div></div>
+<div class="footer-bottom"><div class="shell"><strong>Q Commerce</strong><span>Quantum Marketplace Demo</span></div></div></footer>
+</body></html>
